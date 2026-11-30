@@ -1,6 +1,6 @@
 # Dopl Gang
 
-2–4 kişilik bir parti dövüş oyunu (Mac). İndirmek için: **[Releases](../../releases/latest)** sayfasından `Dopl.Gang-1.0.0.dmg` dosyasını al.
+2–4 kişilik bir parti dövüş oyunu (Mac). İndirmek için: **[Releases](../../releases/latest)** sayfasından `Dopl.Gang-1.1.0.dmg` dosyasını al.
 
 ## Kurulum
 
@@ -22,6 +22,12 @@ Yalnızca Apple silicon (M1 ve sonrası) Mac'lerde çalışır.
 
 Herkes aynı sürümü kullanmalı. Boş yerleri botlar doldurur.
 
+## Güncelleme
+
+1.1.0'dan itibaren oyun açılırken yeni sürüm var mı diye bakar. Varsa sol üstte **"Update … available · press U"** yazar: **U**'ya bas, indirsin; bitince bir daha **U**'ya bas, oyun kendini günceller ve yeniden açılır.
+
+1.0.0 kullanıyorsan bu özellik sende yok: yeni sürümü bir kez buradan indirip Uygulamalar'daki eskisinin üstüne sürükle.
+
 ## Tuşlar
 
-WASD hareket · Space zıpla · Q / E / F yetenekler · fare ya da ok tuşları nişan · Tab yetenek değiştir · `-` `=` ses · M müzik · Esc çıkış
+WASD hareket · Space zıpla · Q / E / F yetenekler · fare ya da ok tuşları nişan · Tab yetenek değiştir · Esc yetenek / renk / isim ekranı · `-` `=` ses · M müzik · U güncelle · Cmd+Q çıkış
