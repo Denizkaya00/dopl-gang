@@ -1,6 +1,6 @@
 # Dopl
 
-2–4 kişilik bir parti dövüş oyunu (Mac). İndirmek için: **[Releases](../../releases/latest)** sayfasından `Dopl-1.2.1.dmg` dosyasını al.
+2–4 kişilik bir parti dövüş oyunu (Mac). İndirmek için: **[Releases](../../releases/latest)** sayfasından `Dopl-1.2.2.dmg` dosyasını al.
 
 ## Kurulum
 
